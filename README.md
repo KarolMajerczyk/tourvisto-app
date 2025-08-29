@@ -85,3 +85,39 @@ This template comes with [Tailwind CSS](https://tailwindcss.com/) already config
 ---
 
 Built with ❤️ using React Router.
+
+
+
+
+Tourvisto App
+
+- Vite - build tool for modern web
+- dashboard app, so no need to use NextJS, istead use React + Vite
+- WebStorm - IDE
+
+mkdir folder_name
+npm create vite@latest folder-name (tylko jak nie masz folderu) lub ./ w tym folderze
+w którym aktualnie jesteśmy
+
+npm -> React -> React Router v7 -> git yes -> install dependecies yes
+
+appwrite - BaaS
+Sentry - for error monitoring
+
+stwórz nowy projekt w sentry
+
+npm run
+
+rafce
+
+npm install clsx tailwind-merge - sprawdź w chatgpt
+
+clsx świetnie ogarnia warunkowe klasy (if, boolean, itp.).
+
+tailwind-merge rozwiązuje konflikty klas Tailwinda.
+
+syncfusion - for UI components
+
+GIT:
+
+- git init
